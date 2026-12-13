@@ -207,7 +207,7 @@ public partial class MainWindow : BaseWindow
                     }
                     catch { }
                     _ = Task.Run(async () => await SendSettingsToWebAsync());
-                    _ = Task.Run(async () => await CheckAndApplyUpdateAsync());
+                    // No automatic update: the upstream installer would replace this build, which has the VR panel.
                     break;
 
                 case "record":
